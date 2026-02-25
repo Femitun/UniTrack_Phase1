@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="jquery-4.0.0.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <form>
+      <label>
+        Course code:
+        <input id="course-code" type="text" name="course-code">
+      </label><br><br>
+      <label>
+        Units:
+        <select name="units" id="units">
+          <option value="1">1 unit</option>
+          <option value="2">2 units</option>
+          <option value="3">3 units</option>
+          <option value="4">4 units</option>
+          <option value="5">5 units</option>
+          <option value="6">6 units</option>
+        </select>
+      </label><br><br>
+      <label>
+        Score:
+        <input type="range" name="score" min="0" max="100" id="score">
+        <output id="score-display" name="score-display" for="score"></output>
+      </label><br><br>
+      <div class="btn-group">
+        <button type="button" id = "addCourse">Add Course</button>
+        <button type="button" id= "calcCGPA">Calculate CGPA</button>
+      </div>
+      <ul id="courseList"></ul>
+      <p id="cgpaResult"></p>
+  </form>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
